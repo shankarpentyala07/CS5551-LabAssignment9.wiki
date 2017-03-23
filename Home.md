@@ -8,7 +8,11 @@ Here we have created a private web service using a mashup of edamam and google k
 
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment9/blob/master/Documentation/img2.JPG)
 
+Google Knowledge Api-
+
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment9/blob/master/Documentation/knowledge.JPG)
+
+Edamam Api -
 
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment9/blob/master/Documentation/Edamam.JPG)
 
